@@ -1,6 +1,6 @@
 # The Suspect in the Lineup
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
 One image: a chubby orange tabby sits bolt upright beside a teal sofa,
 paws together like a suspect in a lineup, wide innocent eyes — while the
