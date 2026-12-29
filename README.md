@@ -2,6 +2,8 @@
 
 [![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/anjayammar74-ship-it/makefun-cat-213/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a) [![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/anjayammar74-ship-it/makefun-cat-213/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+
 One image: a chubby orange tabby sits bolt upright beside a teal sofa,
 paws together like a suspect in a lineup, wide innocent eyes — while the
 cushion keeps a cat-shaped dent, the armrest hangs in claw-shredded strips,
